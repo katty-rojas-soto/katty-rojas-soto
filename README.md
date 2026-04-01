@@ -12,6 +12,14 @@ Actualmente en transición hacia el área de **Recursos Humanos**, respaldada po
 
 ---
 
+## 🚀 Sitio web
+
+Puedes ver el portafolio en:
+
+👉 https://katty-rojas-soto.github.io/
+
+---
+
 ## 🚀 Habilidades  
 
 ### Recursos Humanos  
